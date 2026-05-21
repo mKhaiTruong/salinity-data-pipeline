@@ -1,0 +1,10 @@
+transformation_params:
+  timestamp_col: "timestamp"
+  station_col:   "station_id"
+  salinity_col:  "salinity"
+  train_ratio:   0.7
+  valid_ratio:   0.15
+
+drift_params:
+  p_value_threshold: 0.05
+  s3_key: salinity_baseline.json

@@ -1,0 +1,13 @@
+[project]
+name = "salinity-ingestion"
+version = "0.1.0"
+dependencies = [
+    "salinity-core",
+    "kaggle",
+    "python-dotenv",
+    "joblib",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["ingestion*"]

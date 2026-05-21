@@ -1,0 +1,10 @@
+artifacts_root: artifacts
+
+ingestion_config:
+  root_dir: artifacts/ingestion
+
+transformation_config:
+  root_dir: artifacts/transformation
+
+drift_config:
+  root_dir:  artifacts/drift

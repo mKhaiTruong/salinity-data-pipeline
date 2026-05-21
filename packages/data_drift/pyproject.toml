@@ -1,0 +1,15 @@
+[project]
+name = "salinity-data_drift"
+version = "0.1.0"
+dependencies = [
+    "salinity-core",
+    "numpy",
+    "pandas",
+    "scipy",
+    "boto3",
+    "python-dotenv",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["data_drift*"]

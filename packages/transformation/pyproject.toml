@@ -1,0 +1,15 @@
+[project]
+name = "salinity-transformation"
+version = "0.1.0"
+dependencies = [
+    "salinity-core",
+    "pandas",
+    "scipy",
+    "numpy",
+    "python-dotenv",
+    "kagglehub",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["transformation*"]
